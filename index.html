@@ -1,12 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="api.js"></script>
-    <title>Minha API JS</title>
+    <title>Projeto API - Dev</title>
+    <link rel="stylesheet" href="api.css">
 </head>
 <body>
-    
+
+    <section>
+        <h2>Mural de Utilizadores</h2>
+        <div id="users"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Destaques da Comunidade</h2>
+        <div id="feed-noticias" class="lado-a-lado"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Publicar Novo Conteúdo</h2>
+        <form id="form-cadastro">
+            <input type="text" id="campo-head" placeholder="Título do Card" required>
+            <textarea id="campo-body" placeholder="Conteúdo da mensagem" required></textarea>
+            <button type="submit">Gerar Card</button>
+        </form>
+        <div id="mural"></div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Dados Externos</h2>
+        <button id="sincronizar">Sincronizar API</button>
+        <div id="resposta"></div>
+    </section>
+
+    <script src="api.js"></script>
 </body>
 </html>
